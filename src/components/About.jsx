@@ -13,6 +13,12 @@ const AnimatedNumber = ({ value, duration = 1200, suffix = "" }) => {
     const target = typeof value === 'string' ? parseInt(value.replace(/\D/g, '')) || 0 : (typeof value === 'number' ? value : 0);
 
     useEffect(() => {
+        if (hasAnimated) {
+            setDisplayValue(target);
+        }
+    }, [target, hasAnimated]);
+
+    useEffect(() => {
         const observer = new IntersectionObserver(
             ([entry]) => {
                 if (entry.isIntersecting && !hasAnimated) {
