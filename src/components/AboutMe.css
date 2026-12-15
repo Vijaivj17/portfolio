@@ -242,7 +242,7 @@
 /* Decorative corner accents */
 .am-photo-deco {
     position: absolute;
-    border-radius: 8px;
+    pointer-events: none;
 }
 
 .am-deco-1 {
@@ -252,19 +252,19 @@
     right: -12px;
     border-top: 3px solid #6366f1;
     border-right: 3px solid #6366f1;
-    border-radius: 0 12px 0 0;
-    opacity: 0.5;
+    border-radius: 0 28px 0 0;
+    opacity: 0.55;
 }
 
 .am-deco-2 {
     width: 60px;
     height: 60px;
-    bottom: 20px;
+    bottom: -12px;
     left: -12px;
     border-bottom: 3px solid #ec4899;
     border-left: 3px solid #ec4899;
-    border-radius: 0 0 0 12px;
-    opacity: 0.5;
+    border-radius: 0 0 0 28px;
+    opacity: 0.55;
 }
 
 /* ══════════════════════════════════════════
