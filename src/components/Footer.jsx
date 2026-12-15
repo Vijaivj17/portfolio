@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { TOOLS_URL } from '../constants';
+import { PROFILE } from '../constants';
 import './Footer.css';
 
 /* ── Pixel Pet Character ── */
@@ -50,7 +50,7 @@ const PixelPet = () => {
             ref={petRef}
             className={`pixel-pet ${dir === -1 ? 'flip' : ''} frame-${frame}`}
             style={{ left: `${pos}%` }}
-            title="Pixel Engineer — always coding!"
+            title="Keep building!"
         >
             {/* Pixel art cat/coder via CSS box-shadow */}
             <div className="pet-sprite" />
@@ -72,8 +72,8 @@ const Footer = () => {
                 <div className="footer-content">
                     {/* Brand */}
                     <div className="footer-brand">
-                        <h2 className="footer-logo gradient-text">Samarpan</h2>
-                        <p>Building smart, modern, and creative web experiences.</p>
+                        <h2 className="footer-logo gradient-text">{PROFILE.name}</h2>
+                        <p>{PROFILE.role} — {PROFILE.location}.</p>
                     </div>
 
                     {/* Quick Links */}
@@ -85,11 +85,6 @@ const Footer = () => {
                             <li><a href="#projects">Projects</a></li>
                             <li><a href="#about">About</a></li>
                             <li><a href="#contact">Contact</a></li>
-                            <li>
-                                <a href={TOOLS_URL} target="_blank" rel="noopener noreferrer" className="footer-tools-link">
-                                    <i className='bx bx-rocket'></i> Tools &amp; Products
-                                </a>
-                            </li>
                         </ul>
                     </div>
 
@@ -97,17 +92,17 @@ const Footer = () => {
                     <div className="footer-social">
                         <h3>Connect</h3>
                         <div className="social-links">
-                            <a href="https://github.com/owsam22" target="_blank" rel="noopener noreferrer">
+                            <a href={PROFILE.githubUrl} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
                                 <i className='bx bxl-github'></i>
                             </a>
-                            <a href="https://linkedin.com/in/samarpan22" target="_blank" rel="noopener noreferrer">
+                            <a href={PROFILE.linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
                                 <i className='bx bxl-linkedin-square'></i>
                             </a>
-                            <a href="https://youtube.com/@samarpan.22" target="_blank" rel="noopener noreferrer">
-                                <i className='bx bxl-youtube'></i>
+                            <a href={PROFILE.leetcodeUrl} target="_blank" rel="noopener noreferrer" aria-label="LeetCode" title="LeetCode">
+                                <i className='bx bx-code-alt'></i>
                             </a>
-                            <a href="https://instagram.com/owsam22" target="_blank" rel="noopener noreferrer">
-                                <i className='bx bxl-instagram'></i>
+                            <a href={`mailto:${PROFILE.email}`} aria-label="Email" title="Email">
+                                <i className='bx bx-envelope'></i>
                             </a>
                         </div>
                     </div>
@@ -115,8 +110,8 @@ const Footer = () => {
 
                 {/* Copyright */}
                 <div className="footer-bottom">
-                    <p>© {currentYear} Samarpan — All rights reserved.</p>
-                    <p>Built with ❤️ using React &amp; Vite</p>
+                    <p>© {currentYear} {PROFILE.name} — All rights reserved.</p>
+                    <p>Built with React &amp; Vite</p>
                 </div>
             </div>
         </footer>

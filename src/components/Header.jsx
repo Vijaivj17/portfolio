@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { TOOLS_URL } from '../constants';
+import { PROFILE } from '../constants';
 import './Header.css';
 
 const Header = () => {
@@ -54,10 +54,10 @@ const Header = () => {
             <div className="container">
                 <div className="header-content">
                     <div className="logo-section" onClick={() => scrollToSection('home')}>
-                        <div className="logo gradient-text">Samarpan Jayswal</div>
+                        <div className="logo gradient-text">{PROFILE.name}</div>
                         <div className="status-badge">
                             <span className="status-dot"></span>
-                            <span className="status-text">Available for Freelance</span>
+                            <span className="status-text">Open to Opportunities</span>
                         </div>
                     </div>
 
@@ -72,15 +72,6 @@ const Header = () => {
                                 {section.charAt(0).toUpperCase() + section.slice(1)}
                             </button>
                         ))}
-                        <a
-                            href={TOOLS_URL}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="nav-tools-btn"
-                        >
-                            <i className='bx bx-rocket'></i>
-                            Tools
-                        </a>
                     </nav>
 
                     {/* Mobile Menu Button */}
@@ -104,15 +95,6 @@ const Header = () => {
                             {section.charAt(0).toUpperCase() + section.slice(1)}
                         </button>
                     ))}
-                    <a
-                        href={TOOLS_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="nav-tools-btn"
-                    >
-                        <i className='bx bx-rocket'></i>
-                        Tools & Products
-                    </a>
                 </nav>
             </div>
         </header>

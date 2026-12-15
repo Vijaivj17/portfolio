@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { PROFILE } from '../constants';
 import './Contact.css';
 
 const Contact = () => {
@@ -8,7 +9,7 @@ const Contact = () => {
         message: ''
     });
     const [status, setStatus] = useState({ loading: false, message: '' });
-    const isSuccess = status.message.includes('successfully');
+    const isSuccess = status.message.includes('successfully') || status.message.includes('Opening');
     const isError = status.message.includes('Oops!');
 
     const handleChange = (e) => {
@@ -23,6 +24,25 @@ const Contact = () => {
         setStatus({ loading: true, message: '' });
 
         const scriptURL = import.meta.env.VITE_GOOGLE_SCRIPT_URL;
+        const hasConfiguredScript =
+            scriptURL && !scriptURL.includes('YOUR_GOOGLE_SCRIPT_ID');
+
+        if (!hasConfiguredScript) {
+            const subject = encodeURIComponent(`Portfolio Inquiry from ${formData.name}`);
+            const body = encodeURIComponent(
+                `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
+            );
+            window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
+            setStatus({
+                loading: false,
+                message: `Opening your email client to send directly to ${PROFILE.email}.`
+            });
+            setFormData({ name: '', email: '', message: '' });
+            setTimeout(() => {
+                setStatus({ loading: false, message: '' });
+            }, 5000);
+            return;
+        }
 
         try {
             await fetch(scriptURL, {
@@ -31,11 +51,9 @@ const Contact = () => {
                 body: new FormData(e.target)
             });
 
-            // When using no-cors, the response is opaque, so we can't check response.ok
-            // If the fetch doesn't throw a network error, we assume it was successful.
             setStatus({
                 loading: false,
-                message: 'Thank you! Your message has been sent successfully. 🎉'
+                message: 'Thank you! Your message has been sent successfully.'
             });
             setFormData({ name: '', email: '', message: '' });
 
@@ -46,7 +64,7 @@ const Contact = () => {
             console.error('Error!', error.message);
             setStatus({
                 loading: false,
-                message: 'Oops! Something went wrong. Please try again later. ❌'
+                message: 'Oops! Something went wrong. Please email directly.'
             });
         }
     };
@@ -56,8 +74,23 @@ const Contact = () => {
             <div className="container">
                 <h2 className="section-title">Get In Touch</h2>
                 <p className="contact-subtitle">
-                    Have a project in mind? Let's work together to create something amazing!
+                    Seeking an entry-level Software Engineer or Data Analytics role. Let's connect!
                 </p>
+
+                <div className="contact-direct-links">
+                    <a href={`mailto:${PROFILE.email}`} className="contact-chip">
+                        <i className='bx bx-envelope'></i>
+                        <span>{PROFILE.email}</span>
+                    </a>
+                    <a href={`tel:${PROFILE.phone.replace(/\s+/g, '')}`} className="contact-chip">
+                        <i className='bx bx-phone'></i>
+                        <span>{PROFILE.phone}</span>
+                    </a>
+                    <span className="contact-chip">
+                        <i className='bx bx-map-pin'></i>
+                        <span>{PROFILE.location}</span>
+                    </span>
+                </div>
 
                 <form className="contact-form glass-card" onSubmit={handleSubmit}>
                     <div className="form-group">

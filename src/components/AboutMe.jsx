@@ -1,42 +1,43 @@
 import { useEffect, useRef } from 'react';
 import profileImg from '../assets/img.jpg';
+import { PROFILE } from '../constants';
 import './AboutMe.css';
 
-const achievements = [
+const highlights = [
     {
-        icon: 'bx bx-trophy',
-        title: 'Hackathon Finalist',
-        detail: 'Competed in inter-college hackathons, delivering full-stack solutions under tight deadlines.',
-        color: '#f59e0b',
-    },
-    {
-        icon: 'bx bx-rocket',
-        title: '18+ Live Projects',
-        detail: 'Shipped production-ready web apps used by real users — from fintech dashboards to AI-powered tools.',
+        icon: 'bx bx-briefcase-alt',
+        title: 'Data Analytics Intern — Retech Solution (2024)',
+        detail: 'Cleaned and preprocessed datasets with Python and Excel, built Power BI & Tableau dashboards, and uncovered actionable trends.',
         color: '#6366f1',
     },
     {
-        icon: 'bx bxl-github',
-        title: '500+ GitHub Contributions',
-        detail: 'Consistent open-source presence with contributions spanning full-stack, ML, and DevOps repos.',
+        icon: 'bx bxs-graduation',
+        title: 'B.E. Computer Science & Engineering (2023 – 2027)',
+        detail: 'Dhanalakshmi Srinivasan Engineering College (Autonomous) — maintaining a 7.5 CGPA.',
         color: '#10b981',
     },
     {
-        icon: 'bx bx-brain',
-        title: 'AI & ML Integration',
-        detail: 'Built and deployed machine learning models — including a real-world diabetes risk prediction engine.',
-        color: '#ec4899',
-    },
-    {
-        icon: 'bx bx-devices',
-        title: 'Cross-Platform Builder',
-        detail: 'From live wallpapers to chat apps, I build across platforms — web, desktop, and mobile.',
+        icon: 'bx bx-book-open',
+        title: 'Higher Secondary Certificate — 70% (2023)',
+        detail: 'Completed Class 12th at Aruna Higher Secondary School.',
         color: '#06b6d4',
     },
     {
-        icon: 'bx bx-code-curly',
-        title: 'Full-Stack Engineer',
-        detail: 'Proficient across the entire web stack: React frontends, Node.js APIs, and MongoDB/SQL databases.',
+        icon: 'bx bx-certification',
+        title: 'NPTEL — Python for Data Science',
+        detail: 'Certified by IIT Madras with a score of 65%.',
+        color: '#f59e0b',
+    },
+    {
+        icon: 'bx bx-shield-quarter',
+        title: 'NPTEL — Cyber Security and Privacy',
+        detail: 'Certified by IIT Madras with a score of 63%.',
+        color: '#ec4899',
+    },
+    {
+        icon: 'bx bx-award',
+        title: 'Data Analytics Internship Certificate',
+        detail: 'Internship Completion Certificate awarded by Retech Solution.',
         color: '#8b5cf6',
     },
 ];
@@ -59,7 +60,7 @@ const AboutMe = () => {
     }, []);
 
     return (
-        <section className="about-me-section" ref={sectionRef} aria-label="About Samarpan Jayswal">
+        <section className="about-me-section" ref={sectionRef} aria-label="About Vijai T">
             {/* Subtle background accents */}
             <div className="am-bg-blob am-blob-1" />
             <div className="am-bg-blob am-blob-2" />
@@ -75,39 +76,37 @@ const AboutMe = () => {
                         </span>
                         <div className="am-heading-wrapper">
                             <h2 className="am-heading">
-                                I'm <span className="am-name-highlight">Samarpan Jayswal</span>
+                                I'm <span className="am-name-highlight">{PROFILE.name}</span>
                             </h2>
-                            <span className="am-nickname">~ <a href="https://www.google.com/search?q=owsam22" target="_blank" rel="noopener noreferrer">owsam22</a></span>
                         </div>
                         <p className="am-bio">
-                            A <strong>Full-Stack Engineer</strong> and CS student who obsesses over clean code,
-                            thoughtful architecture, and beautiful interfaces. I build things that are fast,
-                            scalable, and — most importantly — actually useful. From{' '}
-                            <strong>AI-powered web apps</strong> to real-time chat systems and personal
-                            finance dashboards, I turn ideas into living, breathing products.
+                            A <strong>Full Stack Developer</strong> and <strong>Data Analytics Engineer</strong> pursuing
+                            a B.E. in Computer Science &amp; Engineering (CGPA: 7.5). Skilled in{' '}
+                            <strong>Java, Python, OOP, and DBMS</strong>, I build responsive Flask &amp; MySQL web
+                            applications alongside interactive Power BI dashboards.
                         </p>
                         <p className="am-bio">
-                            My work spans the <strong>full product lifecycle</strong> — ideating, designing,
-                            engineering, and deploying. Based in <strong>India</strong>, open to remote work
-                            and collaboration worldwide.
+                            Previously a <strong>Data Analytics Intern at Retech Solution (2024)</strong>, turning raw
+                            datasets into clear visual insights with Python, Excel, Power BI, and Tableau. Based in{' '}
+                            <strong>{PROFILE.location}</strong>, seeking an entry-level Software Engineer role.
                         </p>
                         <div className="am-quick-tags">
-                            <span className="am-tag"><i className="bx bx-map-pin" /> India</span>
-                            <span className="am-tag"><i className="bx bx-graduation" /> CS Student</span>
+                            <span className="am-tag"><i className="bx bx-map-pin" /> {PROFILE.location}</span>
+                            <span className="am-tag"><i className="bx bxs-graduation" /> B.E. CSE (2023 – 2027)</span>
+                            <span className="am-tag"><i className="bx bx-award" /> CGPA: 7.5</span>
                             <span className="am-tag am-tag-available">
-                                <i className="bx bx-circle" /> Available for Freelance
+                                <i className="bx bx-circle" /> Seeking Software Engineer Role
                             </span>
-                            <span className="am-tag"><i className="bx bx-world" /> Open to Remote</span>
                         </div>
                     </div>
 
                     {/* Right — photo */}
                     <div className="am-right">
                         <div className="am-photo-frame">
-                            <img src={profileImg} alt="Samarpan Jayswal" className="am-photo" />
+                            <img src={profileImg} alt={PROFILE.name} className="am-photo" />
                             <div className="am-photo-badge">
                                 <i className="bx bx-code-alt" />
-                                <span>Full-Stack Engineer</span>
+                                <span>Full Stack &amp; Data Analytics</span>
                             </div>
                             <div className="am-photo-deco am-deco-1" />
                             <div className="am-photo-deco am-deco-2" />
@@ -115,13 +114,13 @@ const AboutMe = () => {
                     </div>
                 </div>
 
-                {/* ── Achievements Grid ── */}
+                {/* ── Experience, Education & Certifications Grid ── */}
                 <div className="am-achievements-block am-reveal" style={{ '--am-delay': '0.1s' }}>
                     <h3 className="am-sub-heading">
-                        <i className="bx bx-medal" /> Achievements &amp; Highlights
+                        <i className="bx bx-medal" /> Experience, Education &amp; Certifications
                     </h3>
                     <div className="am-achievements-grid">
-                        {achievements.map((a, i) => (
+                        {highlights.map((a, i) => (
                             <div
                                 key={a.title}
                                 className="am-ach-card"

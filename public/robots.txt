@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap:ADD YOUR SITEMAP URL HERE (example :- https://portfolio.owsam22.com/sitemap.xml)
+# TODO: Uncomment and set your deployed sitemap URL after deployment
+# Sitemap: https://your-domain.com/sitemap.xml

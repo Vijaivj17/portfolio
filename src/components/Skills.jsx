@@ -10,49 +10,178 @@ const Skills = () => {
         {
             direction: 'forward',
             skills: [
-                { name: 'React.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg', category: 'Frontend', level: 'Expert', experience: '3+ Years', description: 'Advanced knowledge of React hooks, context API, and performance optimization. Built numerous complex SPAs.' },
-                { name: 'JavaScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg', category: 'Frontend', level: 'Expert', experience: '4+ Years', description: 'Deep understanding of ES6+, asynchronous programming, and functional paradigms.' },
-                { name: 'HTML5', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg', category: 'Frontend', level: 'Expert', experience: '5+ Years', description: 'Expertise in semantic HTML, accessibility (A11y), and SEO best practices.' },
-                { name: 'Tailwind CSS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg', category: 'Frontend', level: 'Advanced', experience: '2+ Years', description: 'Proficient in building rapid, responsive, and modern UIs using utility-first CSS.' },
-                { name: 'Redux', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg', category: 'Frontend', level: 'Advanced', experience: '2+ Years', description: 'State management for large-scale applications using Redux Toolkit and Saga.' },
-                { name: 'CSS3', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg', category: 'Frontend', level: 'Expert', experience: '5+ Years', description: 'Advanced layout techniques (Flexbox, Grid), animations, and modern CSS features.' },
+                {
+                    name: 'Java',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg',
+                    category: 'Languages',
+                    level: 'Core Skill',
+                    context: 'OOP & Problem Solving',
+                    description: 'Object-oriented programming, clean data structures, and foundational backend logic.'
+                },
+                {
+                    name: 'Python',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg',
+                    category: 'Languages',
+                    level: 'Core Skill',
+                    context: 'Flask & Data Analytics',
+                    description: 'Built full-stack RESTful backends with Flask and performed data cleaning & EDA during internship.'
+                },
+                {
+                    name: 'OOP',
+                    icon: 'https://img.icons8.com/color/48/code.png',
+                    category: 'Core CS',
+                    level: 'Core Skill',
+                    context: 'Java & Python',
+                    description: 'Applying encapsulation, inheritance, polymorphism, and modular design in software projects.'
+                },
+                {
+                    name: 'DBMS',
+                    icon: 'https://img.icons8.com/color/48/database.png',
+                    category: 'Database',
+                    level: 'Core Skill',
+                    context: 'MySQL & Schema Design',
+                    description: 'Relational database modeling, parameterized queries, and SQL GROUP BY aggregations.'
+                },
+                {
+                    name: 'SQL',
+                    icon: 'https://img.icons8.com/color/48/sql.png',
+                    category: 'Database',
+                    level: 'Core Skill',
+                    context: 'Analytics & Backend APIs',
+                    description: 'Writing GROUP BY queries to compute revenue, profit, and category metrics.'
+                },
             ]
         },
         {
             direction: 'reverse',
             skills: [
-                { name: 'Node.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg', category: 'Backend', level: 'Advanced', experience: '3+ Years', description: 'Server-side development using Express and NestJS. Scalable microservices architecture.' },
-                { name: 'Express.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg', category: 'Backend', level: 'Advanced', experience: '3+ Years', description: 'Building RESTful and GraphQL APIs with robust error handling and middleware.' },
-                { name: 'MongoDB', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg', category: 'Database', level: 'Advanced', experience: '3+ Years', description: 'NoSQL database design, aggregation pipelines, and performance tuning.' },
-                { name: 'MySQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg', category: 'Database', level: 'Intermediate', experience: '2+ Years', description: 'Relational database management, complex joins, and query optimization.' },
-                { name: 'Python', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg', category: 'Languages', level: 'Intermediate', experience: '2+ Years', description: 'Automation scripts, data analysis, and backend development with Flask/Django.' },
-                { name: 'PostgreSQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg', category: 'Database', level: 'Intermediate', experience: '2+ Years', description: 'Advanced relational data modeling and full-text search capabilities.' },
+                {
+                    name: 'HTML5',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg',
+                    category: 'Web',
+                    level: 'Proficient',
+                    context: 'Frontend Development',
+                    description: 'Semantic markup and structured layouts for responsive web applications.'
+                },
+                {
+                    name: 'CSS3',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg',
+                    category: 'Web',
+                    level: 'Proficient',
+                    context: 'Responsive UI',
+                    description: 'Crafting clean, responsive interfaces across desktop and mobile viewports.'
+                },
+                {
+                    name: 'JavaScript (ES6)',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg',
+                    category: 'Web',
+                    level: 'Proficient',
+                    context: 'Fetch API & Interactivity',
+                    description: 'Dynamic client-side CRUD workflows and asynchronous Fetch API dashboard updates.'
+                },
+                {
+                    name: 'REST APIs',
+                    icon: 'https://img.icons8.com/color/48/api-settings.png',
+                    category: 'Web',
+                    level: 'Proficient',
+                    context: 'Flask Backend',
+                    description: 'Designing POST, GET, PUT, and DELETE endpoints with input validation and error handling.'
+                },
+                {
+                    name: 'Flask',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg',
+                    category: 'Web',
+                    level: 'Proficient',
+                    context: 'Sales Analytics Web App',
+                    description: 'Building lightweight Python web servers integrated with MySQL and RESTful JSON APIs.'
+                },
+                {
+                    name: 'Chart.js',
+                    icon: 'https://img.icons8.com/color/48/combo-chart--v1.png',
+                    category: 'Web',
+                    level: 'Proficient',
+                    context: 'Interactive Dashboards',
+                    description: 'Line, bar, and doughnut charts with live KPI cards updating without page reloads.'
+                },
             ]
         },
         {
             direction: 'forward',
             skills: [
-                { name: 'OpenAI API', icon: 'https://img.icons8.com/color/48/chatgpt.png', category: 'AI/ML', level: 'Advanced', experience: '1+ Year', description: 'Integrating LLMs, prompt engineering, and building AI-driven features.' },
-                { name: 'NLP', icon: 'https://img.icons8.com/color/48/artificial-intelligence.png', category: 'AI/ML', level: 'Intermediate', experience: '1+ Year', description: 'Natural Language Processing basics, sentiment analysis, and text classification.' },
-                { name: 'Java', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg', category: 'Languages', level: 'Intermediate', experience: '2+ Years', description: 'Object-oriented programming, Spring Boot basics, and enterprise application logic.' },
-                { name: 'C++', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg', category: 'Languages', level: 'Intermediate', experience: '2+ Years', description: 'Systems programming, data structures, and algorithmic problem solving.' },
-                { name: 'SQL', icon: 'https://img.icons8.com/color/48/sql.png', category: 'Database', level: 'Advanced', experience: '4+ Years', description: 'Expertise in complex queries, indexing, and database schema design.' },
+                {
+                    name: 'Power BI',
+                    icon: 'https://img.icons8.com/color/48/power-bi.png',
+                    category: 'Data Analytics',
+                    level: 'Proficient',
+                    context: 'Internship & Zudio Dashboard',
+                    description: 'Interactive BI dashboards with slicers, drill-through filters, heat maps, and DAX measures.'
+                },
+                {
+                    name: 'Excel',
+                    icon: 'https://img.icons8.com/color/48/microsoft-excel-2019--v1.png',
+                    category: 'Data Analytics',
+                    level: 'Proficient',
+                    context: 'Cleaning & Power Query',
+                    description: 'Data cleaning, preprocessing, and Power Query workflows reducing raw inconsistencies by 35%.'
+                },
+                {
+                    name: 'Tableau',
+                    icon: 'https://img.icons8.com/color/48/tableau-software.png',
+                    category: 'Data Analytics',
+                    level: 'Applied',
+                    context: 'Retech Solution Internship',
+                    description: 'Building interactive visual stories and trend analyses for data-driven decisions.'
+                },
+                {
+                    name: 'DAX',
+                    icon: 'https://img.icons8.com/color/48/analytics.png',
+                    category: 'Data Analytics',
+                    level: 'Applied',
+                    context: 'Zudio Sales Dashboard',
+                    description: 'Creating dynamic calculations for daily, weekly, monthly, and yearly profit and revenue tracking.'
+                },
             ]
         },
         {
             direction: 'reverse',
             skills: [
-                { name: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg', category: 'DevOps', level: 'Expert', experience: '4+ Years', description: 'Version control mastery, branching strategies (Gitflow), and collaborative workflows.' },
-                { name: 'Docker', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg', category: 'DevOps', level: 'Intermediate', experience: '1+ Year', description: 'Containerization, Docker Compose for local environments, and image optimization.' },
-                { name: 'Figma', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg', category: 'Design', level: 'Advanced', experience: '2+ Years', description: 'UI/UX design, prototyping, and design system creation.' },
-                { name: 'Postman', icon: 'https://img.icons8.com/dusk/48/postman-api.png', category: 'Tools', level: 'Expert', experience: '3+ Years', description: 'API testing, documentation, and automated collection runs.' },
-                { name: 'Photoshop', icon: 'https://img.icons8.com/color/48/adobe-photoshop--v1.png', category: 'Creative', level: 'Intermediate', experience: '3+ Years', description: 'Image editing, asset creation, and visual design.' },
+                {
+                    name: 'MySQL',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg',
+                    category: 'DB & Tools',
+                    level: 'Proficient',
+                    context: 'Full Stack Web Apps',
+                    description: 'Relational data storage with parameterized SQL queries to prevent SQL injection.'
+                },
+                {
+                    name: 'Git',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg',
+                    category: 'DB & Tools',
+                    level: 'Proficient',
+                    context: 'Version Control',
+                    description: 'Tracking code changes, branching, and maintaining clean project history.'
+                },
+                {
+                    name: 'GitHub',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg',
+                    category: 'DB & Tools',
+                    level: 'Proficient',
+                    context: 'Code Hosting',
+                    description: 'Collaborating and publishing source code and analytical projects.'
+                },
+                {
+                    name: 'VS Code',
+                    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg',
+                    category: 'DB & Tools',
+                    level: 'Proficient',
+                    context: 'Primary IDE',
+                    description: 'Daily development environment for Python, Java, web apps, and SQL debugging.'
+                },
             ]
         }
     ];
 
     const MarqueeRow = ({ skills, direction }) => {
-        // Double the skills for seamless loop
         const doubledSkills = [...skills, ...skills];
 
         return (
@@ -80,14 +209,14 @@ const Skills = () => {
             ref={sectionRef}
         >
             <div className="container">
-                <h2 className="section-title">Skills & Expertise</h2>
+                <h2 className="section-title">Skills &amp; Expertise</h2>
 
                 <div className="skills-layout-wrapper">
                     <div className="skills-visual">
                         <div className="visual-card glass-card">
                             <img
                                 src="https://i.pinimg.com/originals/54/1f/1c/541f1c2e739aac67a89026fe0def22eb.gif"
-                                alt="Creative Visual"
+                                alt="Developer workspace visual"
                                 className="pinterest-gif"
                             />
                             <div className="visual-overlay"></div>
@@ -131,19 +260,19 @@ const Skills = () => {
 
                             <div className="skill-stats">
                                 <div className="stat-item">
-                                    <span className="stat-label">Proficiency</span>
+                                    <span className="stat-label">Focus</span>
                                     <span className="stat-value">{selectedSkill.level}</span>
                                 </div>
                                 <div className="stat-item">
-                                    <span className="stat-label">Experience</span>
-                                    <span className="stat-value">{selectedSkill.experience}</span>
+                                    <span className="stat-label">Applied In</span>
+                                    <span className="stat-value">{selectedSkill.context}</span>
                                 </div>
                             </div>
 
                             <div className="detail-actions">
-                                <a 
-                                    href="#projects" 
-                                    className="see-projects-btn" 
+                                <a
+                                    href="#projects"
+                                    className="see-projects-btn"
                                     onClick={() => setSelectedSkill(null)}
                                 >
                                     <span>Explore Projects</span>
@@ -159,4 +288,3 @@ const Skills = () => {
 };
 
 export default Skills;
-

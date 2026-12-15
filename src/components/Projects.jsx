@@ -1,9 +1,10 @@
 import { useState, useEffect } from 'react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import Loader from './Loader';
+import { PROFILE } from '../constants';
 import './Projects.css';
 
-const GITHUB_USERNAME = 'owsam22';
+const GITHUB_USERNAME = PROFILE.githubUsername;
 const CARDS_PER_PAGE = 3;
 
 const Projects = () => {
@@ -141,7 +142,7 @@ const Projects = () => {
                     </span>
                     <h2 className="projects-main-title">Crafted with Purpose</h2>
                     <p className="projects-main-subtitle">
-                        From full-stack applications to creative experiments — each project represents a unique challenge solved with modern technologies.
+                        From full-stack Flask &amp; MySQL web apps to interactive Power BI dashboards — built to turn data and ideas into practical solutions.
                     </p>
 
                     {/* Filter Tabs */}

@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useMagnetic } from '../hooks/useMagnetic';
+import { PROFILE } from '../constants';
 import './Hero.css';
 import mainimg from '../assets/main-img.webp';
 const Hero = () => {
@@ -10,11 +11,10 @@ const Hero = () => {
     const [isDeleting, setIsDeleting] = useState(false);
 
     const roles = [
-        'Full-Stack Developer',
-        'AI Engineer',
-        'Creative Designer',
-        'Frontend Dev',
-        'Problem Solver'
+        'Full Stack Developer',
+        'Data Analytics Engineer',
+        'Java & Python Developer',
+        'CS Undergraduate'
     ];
 
     useEffect(() => {
@@ -63,7 +63,7 @@ const Hero = () => {
                         <div className="hero-image-wrapper">
                             <img
                                 src={mainimg}
-                                alt="Samarpan - Developer"
+                                alt={`${PROFILE.name} - Full Stack Developer & Data Analytics Engineer`}
                                 className="hero-image"
                             />
                             <div className="image-glow"></div>
@@ -71,14 +71,17 @@ const Hero = () => {
 
                         {/* Social Links */}
                         <div className="hero-socials">
-                            <a href="https://instagram.com/owsam22" target="_blank" rel="noopener noreferrer" className="social-link">
-                                <i className='bx bxl-instagram'></i>
-                            </a>
-                            <a href="https://github.com/owsam22" target="_blank" rel="noopener noreferrer" className="social-link">
+                            <a href={PROFILE.githubUrl} target="_blank" rel="noopener noreferrer" className="social-link" aria-label="GitHub" title="GitHub">
                                 <i className='bx bxl-github'></i>
                             </a>
-                            <a href="https://linkedin.com/in/owsam22" target="_blank" rel="noopener noreferrer" className="social-link">
+                            <a href={PROFILE.linkedinUrl} target="_blank" rel="noopener noreferrer" className="social-link" aria-label="LinkedIn" title="LinkedIn">
                                 <i className='bx bxl-linkedin-square'></i>
+                            </a>
+                            <a href={PROFILE.leetcodeUrl} target="_blank" rel="noopener noreferrer" className="social-link" aria-label="LeetCode" title="LeetCode">
+                                <i className='bx bx-code-alt'></i>
+                            </a>
+                            <a href={`mailto:${PROFILE.email}`} className="social-link" aria-label="Email" title="Email">
+                                <i className='bx bx-envelope'></i>
                             </a>
                         </div>
                     </div>
@@ -86,21 +89,21 @@ const Hero = () => {
                     {/* Hero Text */}
                     <div className="hero-text">
                         <h1 className="hero-title slide-in-right">
-                            Hi, I'm <span className="gradient-text">Samarpan</span>
+                            Hi, I'm <span className="gradient-text">{PROFILE.name}</span>
                         </h1>
                         <h2 className="hero-subtitle slide-in-right" style={{ animationDelay: '0.2s' }}>
                             <span className="typed-text">{displayText}</span>
                             <span className="cursor">|</span>
                         </h2>
                         <p className="hero-description slide-in-right" style={{ animationDelay: '0.4s' }}>
-                            Crafting modern, AI-powered full-stack solutions with creativity and code.
+                            Computer Science undergraduate crafting full-stack web applications and data-driven analytics solutions with Java, Python, Flask, MySQL, and Power BI.
                         </p>
 
                         {/* CTA Buttons */}
                         <div className="hero-buttons slide-in-right" style={{ animationDelay: '0.6s' }}>
                             <a
                                 ref={gitHubBtnRef}
-                                href="https://github.com/owsam22"
+                                href={PROFILE.githubUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="btn btn-primary"
@@ -110,13 +113,12 @@ const Hero = () => {
                             </a>
                             <a
                                 ref={resumeBtnRef}
-                                href="/resume.pdf"
-                                target="_blank"
-                                rel="noopener noreferrer"
+                                href={PROFILE.resumeUrl}
+                                download="Vijai_T_Resume.pdf"
                                 className="btn btn-secondary"
                             >
-                                <i className='bx bx-file'></i>
-                                View Resume
+                                <i className='bx bx-download'></i>
+                                Download Resume
                             </a>
                         </div>
                     </div>

@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-  <loc>ADD YOUR WEBSITE URL HERE AFTER DEPLOYMENT</loc>
+    <!-- TODO: Replace with your deployed website URL -->
+    <loc>https://your-domain.com/</loc>
     <priority>1.0</priority>
   </url>
 </urlset>

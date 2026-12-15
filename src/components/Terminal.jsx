@@ -1,10 +1,11 @@
 import { useState, useRef, useEffect } from 'react';
+import { PROFILE } from '../constants';
 import './Terminal.css';
 
 const Terminal = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [history, setHistory] = useState([
-        "Welcome to Samarpan's Shell (v1.0.4)",
+        "Welcome to Vijai's Shell (v1.0.4)",
         "Type 'help' to see available commands."
     ]);
     const [input, setInput] = useState('');
@@ -15,12 +16,12 @@ const Terminal = () => {
     const offset = useRef({ x: 0, y: 0 });
 
     const commands = {
-        help: "Available: about, skills, projects, contact, clear, cd [section], kill, whoami",
-        about: "Samarpan: Full-Stack & AI dev. I build real-world AI solutions.",
-        skills: "React, Node, Python, AI (NLP/LLMs), Creative Design.",
-        projects: "Featured: AI Recipe App, Portfolio, E-commerce.",
-        whoami: "Samarpan. Developer. Designer. Problem Solver.",
-        contact: "Email: your@email.com | GitHub: owsam22",
+        help: "Available: about, skills, projects, contact, resume, clear, cd [section], kill, whoami",
+        about: "Vijai T: Full Stack Developer & Data Analytics Engineer (B.E. CSE, CGPA 7.5).",
+        skills: "Java, Python, HTML5, CSS3, JavaScript (ES6), REST APIs, Chart.js, Flask, MySQL, Power BI, Excel, Git.",
+        projects: "Featured: Client Management, Zudio Sales Analysis Dashboard, Sales Analytics Web App.",
+        whoami: "Vijai T — Full Stack Developer | Data Analytics Engineer.",
+        contact: `Email: ${PROFILE.email} | Phone: ${PROFILE.phone} | GitHub: ${PROFILE.githubUsername}`,
         resume: "Opening resume.pdf...",
         clear: "clear",
         kill: "kill",
@@ -66,10 +67,10 @@ const Terminal = () => {
                 setIsOpen(false);
             } else if (cmd === 'ls') {
                 if (arg === 'skills') {
-                    response = "Skills: React, Node, Python, AI Modules. \nGo to skills section? (y/n)";
+                    response = "Skills: Java, Python, HTML5, CSS3, JavaScript, MySQL, Power BI, Excel. \nGo to skills section? (y/n)";
                     setPendingAction('skills');
                 } else if (arg === 'projects') {
-                    response = "Projects: AI Recipe App, Chat Dashboard, Portfolio. \nGo to projects section? (y/n)";
+                    response = "Projects: Client Management, Zudio Sales Analysis Dashboard, Sales Analytics Web App. \nGo to projects section? (y/n)";
                     setPendingAction('projects');
                 } else {
                     response = "Usage: ls [skills|projects]";
@@ -87,7 +88,7 @@ const Terminal = () => {
             }
 
             if (cmd === 'resume') {
-                window.open('/resume.pdf', '_blank');
+                window.open(PROFILE.resumeUrl, '_blank');
             }
 
             setInput('');
@@ -163,7 +164,7 @@ const Terminal = () => {
                     <span className="dot yellow"></span>
                     <span className="dot green"></span>
                 </div>
-                <div className="terminal-title">samarpan@portfolio:~$</div>
+                <div className="terminal-title">vijai@portfolio:~$</div>
             </div>
             <div className="terminal-body" onClick={() => document.getElementById('term-input').focus()}>
                 <div className="terminal-history">
