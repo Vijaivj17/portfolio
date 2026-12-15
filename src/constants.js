@@ -10,5 +10,6 @@ export const PROFILE = {
     githubUrl: 'https://github.com/Vijaivj17',
     linkedinUrl: 'https://linkedin.com/in/vijai-t',
     leetcodeUrl: 'https://leetcode.com/u/vijia17',
+    websiteUrl: 'https://portfolio-ruby-nine-54.vercel.app/',
     resumeUrl: '/resume.pdf',
 };
