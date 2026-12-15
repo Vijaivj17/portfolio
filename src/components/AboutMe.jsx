@@ -35,12 +35,6 @@ const highlights = [
         color: '#ec4899',
     },
     {
-        icon: 'bx bx-award',
-        title: 'Data Analytics Internship Certificate',
-        detail: 'Internship Completion Certificate awarded by Retech Solution.',
-        color: '#8b5cf6',
-    },
-    {
         icon: 'bx bx-cloud',
         title: 'AWS — Solutions Architecture Job Simulation',
         detail: 'Forage Certificate of Completion (Dec 2024) — Practical tasks in designing a simple, scalable hosting architecture.',
