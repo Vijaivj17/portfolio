@@ -17,12 +17,6 @@ const highlights = [
         color: '#10b981',
     },
     {
-        icon: 'bx bx-book-open',
-        title: 'Higher Secondary Certificate — 70% (2023)',
-        detail: 'Completed Class 12th at Aruna Higher Secondary School.',
-        color: '#06b6d4',
-    },
-    {
         icon: 'bx bx-certification',
         title: 'NPTEL — Python for Data Science',
         detail: 'Certified by IIT Madras with a score of 65%.',
