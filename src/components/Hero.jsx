@@ -4,7 +4,6 @@ import { PROFILE } from '../constants';
 import './Hero.css';
 import mainimg from '../assets/main-img.webp';
 const Hero = () => {
-    const gitHubBtnRef = useMagnetic(0.3);
     const resumeBtnRef = useMagnetic(0.3);
     const [currentRole, setCurrentRole] = useState(0);
     const [displayText, setDisplayText] = useState('');
@@ -102,20 +101,10 @@ const Hero = () => {
                         {/* CTA Buttons */}
                         <div className="hero-buttons slide-in-right" style={{ animationDelay: '0.6s' }}>
                             <a
-                                ref={gitHubBtnRef}
-                                href={PROFILE.githubUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="btn btn-primary"
-                            >
-                                <i className='bx bxl-github'></i>
-                                View GitHub
-                            </a>
-                            <a
                                 ref={resumeBtnRef}
                                 href={PROFILE.resumeUrl}
                                 download="Vijai_T_Resume.pdf"
-                                className="btn btn-secondary"
+                                className="btn btn-primary"
                             >
                                 <i className='bx bx-download'></i>
                                 Download Resume
