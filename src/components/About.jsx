@@ -137,13 +137,13 @@ const About = () => {
                         <div className="impact-stats-v2">
                             <div className="stat-group">
                                 <span className="stat-val">
-                                    <AnimatedNumber value={2} />
+                                    <AnimatedNumber value={3} />
                                 </span>
                                 <span className="stat-lab">Featured Projects</span>
                             </div>
                             <div className="stat-group">
                                 <span className="stat-val">
-                                    <AnimatedNumber value={3} />
+                                    <AnimatedNumber value={5} />
                                 </span>
                                 <span className="stat-lab">Certifications</span>
                             </div>

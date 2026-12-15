@@ -40,6 +40,18 @@ const highlights = [
         detail: 'Internship Completion Certificate awarded by Retech Solution.',
         color: '#8b5cf6',
     },
+    {
+        icon: 'bx bx-cloud',
+        title: 'AWS — Solutions Architecture Job Simulation',
+        detail: 'Forage Certificate of Completion (Dec 2024) — Practical tasks in designing a simple, scalable hosting architecture.',
+        color: '#f97316',
+    },
+    {
+        icon: 'bx bx-bar-chart-alt-2',
+        title: 'Deloitte — Data Analytics Job Simulation',
+        detail: 'Forage Certificate of Completion (Oct 2026) — Practical tasks in data analysis and forensic technology.',
+        color: '#14b8a6',
+    },
 ];
 
 const AboutMe = () => {
