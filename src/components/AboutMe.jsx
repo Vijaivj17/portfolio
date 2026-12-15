@@ -40,6 +40,12 @@ const highlights = [
         detail: 'Forage Certificate of Completion (Oct 2026) — Practical tasks in data analysis and forensic technology.',
         color: '#14b8a6',
     },
+    {
+        icon: 'bx bx-code-block',
+        title: 'Udemy — Full-Stack Web Development Bootcamp',
+        detail: 'Certificate of Completion in Full-Stack Web Development.',
+        color: '#8b5cf6',
+    },
 ];
 
 const AboutMe = () => {
